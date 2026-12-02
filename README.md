@@ -1,7 +1,7 @@
 # Mobilidade urbana: transporte público e o crescimento da população em Salvador-BA
 
 Projeto A3 da UC **Análise de Dados e Big Data** da **UNIFACS**.
-Professor: **Eduardo Sidney da Silva Xavier**. Entrega final: 03/12/2026.
+Professor: **Eduardo Sidney da Silva Xavier**.
 
 | Entrega | Link |
 |---|---|
